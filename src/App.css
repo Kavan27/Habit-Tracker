@@ -1,38 +1,96 @@
-.App {
-  text-align: center;
+.app-container {
+  display: flex;
+  height: 100vh;
+  font-family: sans-serif;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
+.sidebar {
+  width: 100px;
+  background: #f0f0f0;
   display: flex;
   flex-direction: column;
   align-items: center;
+  padding-top: 20px;
+}
+
+.sidebar-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 20px;
+  font-size: 12px;
+}
+
+.sidebar-icon {
+  font-size: 24px;
+}
+
+.main-content {
+  flex: 1;
+  padding: 20px;
+  position: relative;
+}
+
+.top-bar {
+  position: absolute;
+  top: 0;
+  right: 0;
+  padding: 10px;
+}
+
+.auth-button {
+  margin-left: 10px;
+  padding: 5px 10px;
+}
+
+.date-header {
+  margin-top: 40px;
+  display: flex;
   justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+  gap: 20px;
+  font-size: 24px;
 }
 
-.App-link {
-  color: #61dafb;
+.date-number {
+  width: 30px;
+  text-align: center;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.date-number.active {
+  border: 2px solid #f66;
+  border-radius: 50%;
+  color: #f66;
+}
+
+.day-name {
+  text-align: center;
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+.habit-list {
+  margin-top: 30px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+}
+
+.habit-item {
+  display: flex;
+  align-items: center;
+  background: #fff;
+  padding: 10px 20px;
+  border: 1px solid #ccc;
+  width: 60%;
+  justify-content: space-between;
+}
+
+.habit-icon {
+  margin-right: 10px;
+}
+
+.habit-actions .action-btn {
+  margin-left: 5px;
+  padding: 5px 10px;
 }
